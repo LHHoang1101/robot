@@ -1,0 +1,80 @@
+[
+  {
+    "title": "Bài Số Một",
+    "artist": "Local",
+    "keywords": [
+      "1",
+      "bai 1",
+      "bài 1",
+      "bai so mot",
+      "bài số một",
+      "nhac 1",
+      "nhạc 1",
+      "mo bai 1",
+      "mở bài 1",
+      "phat bai 1",
+      "phát bài 1"
+    ],
+    "file": "1.mp3"
+  },
+  {
+    "title": "Bài Số Hai",
+    "artist": "Local",
+    "keywords": [
+      "2",
+      "bai 2",
+      "bài 2",
+      "bai so hai",
+      "bài số hai",
+      "nhac 2",
+      "nhạc 2",
+      "mo bai 2",
+      "mở bài 2",
+      "phat bai 2",
+      "phát bài 2"
+    ],
+    "file": "2.mp3"
+  },
+  {
+    "title": "Lofi",
+    "artist": "Local",
+    "keywords": [
+      "lofi",
+      "lo fi",
+      "nhac lofi",
+      "nhạc lofi",
+      "mo lofi",
+      "mở lofi",
+      "phat lofi",
+      "phát lofi",
+      "nhac chill",
+      "nhạc chill",
+      "chill",
+      "hoc bai",
+      "học bài",
+      "lam viec",
+      "làm việc"
+    ],
+    "file": "lofi.mp3"
+  },
+  {
+    "title": "Relax",
+    "artist": "Local",
+    "keywords": [
+      "relax",
+      "thu gian",
+      "thư giãn",
+      "nhac relax",
+      "nhạc relax",
+      "nhac thu gian",
+      "nhạc thư giãn",
+      "mo nhac thu gian",
+      "mở nhạc thư giãn",
+      "phat nhac thu gian",
+      "phát nhạc thư giãn",
+      "nghi ngoi",
+      "nghỉ ngơi"
+    ],
+    "file": "relax.mp3"
+  }
+]

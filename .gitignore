@@ -1,0 +1,171 @@
+# =========================================================
+# ESP-IDF / ESP32 build output
+# =========================================================
+**/build/
+**/managed_components/
+**/sdkconfig.old
+**/dependencies.lock
+**/compile_commands.json
+
+# Firmware / binary output
+**/*.bin
+**/*.elf
+**/*.map
+**/*.hex
+**/*.uf2
+
+
+# =========================================================
+# Python
+# =========================================================
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+**/.venv/
+**/venv/
+**/env/
+
+
+# =========================================================
+# Node.js / frontend / backend
+# =========================================================
+**/node_modules/
+**/dist/
+**/build/
+**/.next/
+**/.nuxt/
+**/.cache/
+
+
+# =========================================================
+# Logs
+# =========================================================
+**/*.log
+**/logs/
+**/log/
+
+
+# =========================================================
+# IDE / Editor
+# =========================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# =========================================================
+# OS files
+# =========================================================
+Thumbs.db
+desktop.ini
+.DS_Store
+
+
+# =========================================================
+# Secrets / tokens / credentials
+# =========================================================
+**/.env
+**/.env.*
+**/secrets.yaml
+**/secret.yaml
+**/*secret*
+**/*token*
+**/*credentials*
+**/*private*
+**/*apikey*
+**/*api_key*
+
+# Nếu có file chứa Wi-Fi/token thật thì thêm riêng ở đây
+# **/wifi_config.h
+# **/config_private.h
+
+
+# =========================================================
+# Music / media files
+# Không push nhạc thật lên GitHub vì nặng và có thể dính bản quyền
+# =========================================================
+music_server/music/
+**/music/
+**/*.mp3
+**/*.wav
+**/*.flac
+**/*.aac
+**/*.m4a
+**/*.ogg
+**/*.webm
+**/*.mp4
+**/*.mov
+**/*.avi
+**/*.mkv
+
+
+# =========================================================
+# FFmpeg build / binary package
+# Không push ffmpeg build sẵn, chỉ ghi hướng dẫn cài trong README
+# =========================================================
+**/ffmpeg-*/
+**/ffmpeg*/
+**/ffprobe*
+**/ffplay*
+
+
+# =========================================================
+# Reference / backup folders
+# =========================================================
+New folder/
+**/xiaozhi_music_ref/
+**/backup/
+**/bak/
+**/old/
+**/tmp/
+**/temp/
+
+
+# =========================================================
+# Test resources / large model assets
+# Thư mục này trong xiaozhi_server chứa model/texture/motion test nặng
+# Không cần push nếu không dùng cho đồ án
+# =========================================================
+xiaozhi_server/main/xiaozhi-server/test/resources/
+**/test/resources/
+**/runtime/
+**/*.moc3
+**/*.model3.json
+**/*.motion3.json
+**/*.physics3.json
+**/*.pose3.json
+**/*.cdi3.json
+**/texture_*.png
+
+
+# =========================================================
+# Archives / compressed files
+# =========================================================
+**/*.zip
+**/*.rar
+**/*.7z
+**/*.tar
+**/*.tar.gz
+**/*.gz
+
+
+# =========================================================
+# Database / local runtime data
+# =========================================================
+**/*.db
+**/*.sqlite
+**/*.sqlite3
+**/data/
+**/cache/
+
+
+# =========================================================
+# Docker local override files
+# Giữ docker-compose.yml nếu không chứa token/mật khẩu thật
+# =========================================================
+**/docker-compose.override.yml
