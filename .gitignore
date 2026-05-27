@@ -34,7 +34,7 @@
 # Node.js / frontend / backend
 # =========================================================
 **/node_modules/
-**/dist/
+#**/dist/
 **/build/
 **/.next/
 **/.nuxt/
